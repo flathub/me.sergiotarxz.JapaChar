@@ -94,6 +94,6 @@ modules:
     sources: 
       - type: "git"
         url: 'https://github.com/sergiotarxz/Japachar'
-        commit: '7d3c7546623e8a6b1f7c1ee3f6d1102abbcd7554'
-        tag: 'v3.00'
+        commit: 'dbb2acbf2407d1aacd9f4b8c4751c768342e62f6'
+        tag: 'v3.01'
         dest: 'JapaCharSource'
