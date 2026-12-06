@@ -82,7 +82,7 @@ modules:
       - 'cd JapaCharSource; perl Build.PL'
       - 'cd JapaCharSource; perl Build build'
       - 'cp -vr JapaCharSource ${FLATPAK_DEST}/JapaChar'
-      - 'glib-compile-resources --sourcedir=${FLATPAK_DEST}/JapaChar ${FLATPAK_DEST}/JapaChar/resources.xml'
+      - 'glib-compile-resources --sourcedir=${FLATPAK_DEST}/JapaChar/share ${FLATPAK_DEST}/JapaChar/share/resources.xml'
       - 'install -Dm644 JapaCharSource/me.sergiotarxz.JapaChar.desktop -t /app/share/applications/'
       - 'install -Dm755 JapaCharSource/run.sh /app/bin/japachar'
       - 'install -Dm644 JapaCharSource/me.sergiotarxz.JapaChar-256.png /app/share/icons/hicolor/256x256/apps/me.sergiotarxz.JapaChar.png'
@@ -94,6 +94,6 @@ modules:
     sources: 
       - type: "git"
         url: 'https://github.com/sergiotarxz/Japachar'
-        commit: 'b4e704c83878c55b410d95e69fc0aa64b4e6d863'
-        tag: 'v2.14'
+        commit: '7d3c7546623e8a6b1f7c1ee3f6d1102abbcd7554'
+        tag: 'v3.00'
         dest: 'JapaCharSource'

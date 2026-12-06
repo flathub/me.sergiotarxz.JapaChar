@@ -12,6 +12,12 @@
       "url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/DBD-SQLite-1.76.tar.gz"
    },
    {
+      "dest": "perl-libs/File-ShareDir",
+      "sha256": "3bb2a20ba35df958dc0a4f2306fc05d903d8b8c4de3c8beefce17739d281c958",
+      "type": "archive",
+      "url": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.tar.gz"
+   },
+   {
       "dest": "perl-libs/ExtUtils-Depends",
       "sha256": "02b9a46450050ce19b325b23e46bb4ec644229d7f2d95044f67a86d8efacdc29",
       "type": "archive",
@@ -407,7 +413,8 @@
          "(make_install perl-libs/DBIx-Class)",
          "(make_install perl-libs/Crypt-URandom)",
          "(make_install perl-libs/Mojolicious)",
-         "(make_install perl-libs/Text-CSV)"
+         "(make_install perl-libs/Text-CSV)",
+         "(make_install perl-libs/File-ShareDir)"
       ],
       "dest": "perl-libs",
       "dest-filename": "install.sh",
